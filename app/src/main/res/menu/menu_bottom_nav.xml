@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_home"
+        android:title="@string/inicio"
+        android:icon="@drawable/home" />
+
+    <item
+        android:id="@+id/nav_paquetes"
+        android:title="@string/paquetes"
+        android:icon="@drawable/outline_add_ad_24"/>
+
+    <item
+        android:id="@+id/nav_carrito"
+        android:title="@string/carrito"
+        android:icon="@drawable/productos"/>
+
+    <item
+        android:id="@+id/nav_perfil"
+        android:title="@string/perfil"
+        android:icon="@drawable/perfill"/>
+
+
+</menu>

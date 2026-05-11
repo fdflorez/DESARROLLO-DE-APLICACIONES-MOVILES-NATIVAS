@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/fondoverde"
+    tools:context=".ui.Auth.RegistroActivity">
+
+    <ImageView
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:layout_gravity="center"
+        android:layout_marginTop="40dp"
+        android:src="@mipmap/logopsylo_foreground" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/registro"
+        android:textSize="30sp"
+        android:gravity="center"
+        android:textColor="@color/gren"
+        android:textStyle="bold|italic"/>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="25dp">
+
+            <EditText
+                android:id="@+id/re_nombres"
+                android:layout_width="match_parent"
+                android:layout_height="38dp"
+                android:background="@drawable/style_edit_text"
+                android:ems="10"
+                android:hint="@string/nombres"
+                android:inputType="textEmailAddress"
+                android:paddingStart="15dp"
+                android:layout_marginTop="20dp"
+                android:paddingEnd="15dp"
+                android:textColor="@color/gren"
+                />
+            <EditText
+                android:id="@+id/re_apellidos"
+                android:layout_width="match_parent"
+                android:layout_height="38dp"
+                android:background="@drawable/style_edit_text"
+                android:ems="10"
+                android:hint="@string/apellidos"
+                android:inputType="textEmailAddress"
+                android:layout_marginTop="20dp"
+                android:paddingStart="15dp"
+                android:paddingEnd="15dp"
+                android:textColor="@color/gren"
+                />
+
+            <EditText
+                android:id="@+id/re_correo"
+                android:layout_width="match_parent"
+                android:layout_height="38dp"
+                android:background="@drawable/style_edit_text"
+                android:ems="10"
+                android:hint="@string/correo_electronico"
+                android:inputType="textEmailAddress"
+                android:paddingStart="15dp"
+                android:layout_marginTop="20dp"
+                android:paddingEnd="15dp"
+                android:textColor="@color/gren"
+                />
+            <EditText
+                android:id="@+id/re_contreseña"
+                android:layout_width="match_parent"
+                android:layout_height="38dp"
+                android:background="@drawable/style_edit_text"
+                android:ems="10"
+                android:hint="@string/contrase_a"
+                android:inputType="textEmailAddress"
+                android:layout_marginTop="20dp"
+                android:paddingStart="15dp"
+                android:paddingEnd="15dp"
+                android:textColor="@color/gren"
+                />
+            <EditText
+                android:id="@+id/re_recontreseña"
+                android:layout_width="match_parent"
+                android:layout_height="38dp"
+                android:background="@drawable/style_edit_text"
+                android:ems="10"
+                android:hint="@string/repita_la_contrase_a"
+                android:inputType="textEmailAddress"
+                android:layout_marginTop="20dp"
+                android:paddingStart="15dp"
+                android:paddingEnd="15dp"
+                android:textColor="@color/gren"
+                />
+            <CheckBox
+                android:id="@+id/re_check_terminos"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="25dp"
+                android:gravity="center"
+                android:text="@string/terminos_y_condiciones"
+                android:textSize="20sp"
+                android:buttonTint="@color/gren"
+                android:textColor="@color/gren"/>
+
+            <Button
+                android:id="@+id/btn_registrar"
+                android:layout_width="200dp"
+                android:layout_height="45dp"
+                android:text="@string/regitrar"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="@color/white"
+                android:backgroundTint="@color/gren"
+                android:layout_marginBottom="20dp"
+                android:layout_marginTop="10dp"
+                app:strokeWidth="2dp"
+                app:strokeColor="@color/white"
+                />
+            <TextView
+                android:id="@+id/re_cuenta"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:paddingStart="15dp"
+                android:paddingEnd="15dp"
+                android:text="@string/ya_tienes_cuenta_iniciar_sesi_n"
+                android:textAlignment="center"
+                android:textAppearance="@style/TextAppearance.AppCompat.Body1"
+                android:textColor="@color/Red"
+                android:textSize="17sp"
+                android:textStyle="bold"/>
+
+
+
+
+        </LinearLayout>
+
+    </ScrollView>
+
+
+
+
+
+
+
+</LinearLayout>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="@color/fondoverde"
+    tools:context=".ui.inicio.InicioActivity">
+
+    <ImageView
+        android:layout_width="300dp"
+        android:layout_height="300dp"
+        android:src="@mipmap/logopsylo_foreground"
+    />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginTop="30dp"
+        android:paddingStart="15dp"
+        android:paddingEnd="15dp"
+        android:text="@string/bienvenidos_est_bien_pedir_ayuda_cuando_lo_necesites"
+        android:textAlignment="center"
+        android:textAppearance="@style/TextAppearance.AppCompat.Body1"
+        android:textColor="@color/gren"
+        android:textSize="24sp"
+        android:textStyle="bold|italic"
+        />
+
+    <Button
+        android:id="@+id/btn_ingresar"
+        android:layout_width="200dp"
+        android:layout_height="45dp"
+        android:text="@string/ingresar"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="@color/white"
+        android:backgroundTint="@color/gren"
+        android:layout_marginTop="50dp"
+        />
+    <TextView
+        android:id="@+id/tv_Registrase"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginTop="30dp"
+        android:paddingStart="15dp"
+        android:paddingEnd="15dp"
+        android:text="@string/registrate"
+        android:textAlignment="center"
+        android:textAppearance="@style/TextAppearance.AppCompat.Body1"
+        android:textColor="@color/Red"
+        android:textSize="17sp"
+        android:textStyle="bold"/>
+
+</LinearLayout>
