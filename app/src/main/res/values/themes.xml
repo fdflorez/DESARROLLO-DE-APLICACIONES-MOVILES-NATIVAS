@@ -8,6 +8,34 @@
 
     <style name="Theme.Psylo" parent="Base.Theme.Psylo" />
 
+    <style name="CustomCalendarView">
+        <item name="android:dateTextAppearance">@style/CustomCalendarDateText</item>
+        <item name="android:weekDayTextAppearance">@style/CustomCalendarWeekDayText</item>
+        <item name="android:headerMonthTextAppearance">@style/CustomCalendarHeaderText</item>
+        <item name="android:focusedMonthDateColor">@color/gren</item>
+        <item name="android:unfocusedMonthDateColor">@color/gren</item>
+        <item name="android:selectedWeekBackgroundColor">@color/gren</item>
+        <item name="android:weekNumberColor">@color/gren</item>
+        <item name="android:weekSeparatorLineColor">@android:color/transparent</item>
+    </style>
+
+    <style name="CustomCalendarDateText">
+        <item name="android:textColor">@color/gren</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+
+    <style name="CustomCalendarWeekDayText">
+        <item name="android:textColor">@color/gren</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="CustomCalendarHeaderText">
+        <item name="android:textColor">@color/gren</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
     <!-- Tema para evitar el doble logo en Android 12+ -->
     <style name="Theme.App.Starting" parent="Theme.SplashScreen">
         <item name="windowSplashScreenBackground">@color/white</item>

@@ -1,6 +1,11 @@
 package com.example.psylo.ui
 
-import android.graphics.drawable.Drawable
+import android.content.Intent
+import com.example.psylo.SupabaseClient
+import com.example.psylo.ui.inicio.InicioActivity
+import io.github.jan.supabase.auth.auth
+import androidx.lifecycle.lifecycleScope
+import kotlinx.coroutines.launch
 import android.os.Bundle
 import androidx.appcompat.widget.Toolbar
 import androidx.activity.enableEdgeToEdge
@@ -14,6 +19,7 @@ import com.example.psylo.R
 import com.example.psylo.ui.main.admin.AdminFragment
 import com.example.psylo.ui.main.admin.ProfesionalesFragment
 import com.example.psylo.ui.main.admin.UsuariosFragment
+import com.example.psylo.ui.main.citas.Citas
 import com.example.psylo.ui.main.perfil.PerfilFragment
 import com.example.psylo.ui.main.productos.CarritoFragment
 import com.example.psylo.ui.main.productos.HomeFragment
@@ -36,6 +42,10 @@ class MainActivity : AppCompatActivity() {
         val bottomNav = findViewById<BottomNavigationView>(R.id.bottom_nav)
         val navView = findViewById<NavigationView>(R.id.nav_view)
 
+        // Esto permite que los iconos se vean con sus colores originales
+        navView.itemIconTintList = null
+        bottomNav.itemIconTintList = null
+
         setSupportActionBar(toolbar)
         supportActionBar?.setDisplayShowTitleEnabled(false)
 
@@ -56,8 +66,8 @@ class MainActivity : AppCompatActivity() {
         bottomNav.setOnItemSelectedListener { item ->
             when (item.itemId) {
                 R.id.nav_home -> cargarFragment(HomeFragment())
-                R.id.nav_paquetes -> cargarFragment(PaquetesFragment())
-                R.id.nav_carrito -> cargarFragment(CarritoFragment())
+                R.id.nav_Citas -> cargarFragment(Citas())
+                R.id.nav_carrito -> cargarFragment(HomeFragment()) // Redirigir a productos destacados (Home)
                 R.id.nav_perfil -> cargarFragment(PerfilFragment())
             }
             true
@@ -67,11 +77,26 @@ class MainActivity : AppCompatActivity() {
             when (item.itemId) {
                 R.id.nav_admin -> cargarFragment(AdminFragment())
                 R.id.nav_usuarios -> cargarFragment(UsuariosFragment())
-                R.id.nav_perfil -> cargarFragment(ProfesionalesFragment())
-                R.id.nav_logout -> finish()
+                R.id.nav_profesionales -> cargarFragment(ProfesionalesFragment())
+                R.id.nav_perfil -> cargarFragment(PerfilFragment())
+                R.id.nav_logout -> cerrarSesion()
             }
             drawerLayout.closeDrawers()
             true
+        }
+    }
+
+    private fun cerrarSesion() {
+        lifecycleScope.launch {
+            try {
+                SupabaseClient.client.auth.signOut()
+            } catch (e: Exception) {
+                // Ignorar error al cerrar sesión
+            }
+            val intent = Intent(this@MainActivity, InicioActivity::class.java)
+            intent.flags = Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK
+            startActivity(intent)
+            finish()
         }
     }
 

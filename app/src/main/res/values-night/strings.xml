@@ -33,4 +33,16 @@
     <string name="men">Menú</string>
     <string name="psylo">PSYLO</string>
     <string name="autenticaci_n_biometrica">Autenticación Biometrica</string>
+    <string name="Perfil">Perfil</string>
+    <string name="editar_perfil">Editar Perfil</string>
+    <string name="foto_de_perfil">foto_de_perfil</string>
+    <string name="citas">Citas</string>
+    <string name="agendar_cita">Agendar Cita</string>
+    <string name="editar_perfil_titulo">editar_perfil_titulo</string>
+    <string name="fotoo_de_perfil">Fotoo de perfil</string>
+    <string name="cambiar_foto">cambiar_foto</string>
+    <string name="nueva_contrase_a_opcional">nueva_contrase_a_opcional</string>
+    <string name="repetir_nueva_contrase_a">repetir_nueva_contrase_a</string>
+    <string name="guardar_cambios">guardar_cambios</string>
+    <string name="Editar_perfil">Editar_perfil</string>
 </resources>

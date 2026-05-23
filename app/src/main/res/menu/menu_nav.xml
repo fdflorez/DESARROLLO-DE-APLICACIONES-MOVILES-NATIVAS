@@ -12,11 +12,16 @@
         <item
             android:id="@+id/nav_usuarios"
             android:title="@string/usuarios"
-            android:icon="@drawable/perfill"/>
+            android:icon="@drawable/servicios"/>
+
+        <item
+            android:id="@+id/nav_profesionales"
+            android:title="@string/profesionales"
+            android:icon="@drawable/profesionales"/>
 
         <item
             android:id="@+id/nav_perfil"
-            android:title="@string/profesionales"
+            android:title="@string/perfil"
             android:icon="@drawable/perfill"/>
 
     </group>
